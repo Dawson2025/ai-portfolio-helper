@@ -4,7 +4,6 @@ resource_type: "derived_document"
 resource_name: "0AGNOSTIC"
 entity_id: "ada4ecf2-3202-4a30-a896-3d85d7f46be0"
 short_path_canonical: true
-deep_breadcrumb_path: "layer_1/layer_1_projects/layer_1_project_school/.../layer_4_subx3_feature_ai_workspace_example_breadcrumb/layer_5/layer_5_subx4_features/layer_5_subx4_feature_ai_portfolio_helper_breadcrumb/"
 ---
 
 # AI Portfolio Helper Workspace
@@ -18,7 +17,7 @@ You are an agent at the **AI Portfolio Helper** entity — a teaching artifact f
 - **Role**: Worked example + interactive workspace that helps learners determine what kind of project to build, suggests different implementation approaches, and maps projects to learnable skills
 - **Scope**: Portfolio strategy, project selection criteria, implementation trade-offs, skill-building alignment *within the surface area of learner goals and constraints* 
 - **Audience**: AI Society members and anyone building a technical portfolio — primarily those transitioning from coursework to independent projects
-- **Architecture**: This is a **short-path canonical entity** (sibling of `short_ai_workspace_example`, `short_sandbox_program`). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Workspace Example breadcrumb** in the deep school hierarchy
+- **Architecture**: This is a **short-path canonical entity** (sibling of `short_ai_workspace_example`). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Workspace Example breadcrumb** in the deep school hierarchy
 
 ## Start Here — for new users / students
 
