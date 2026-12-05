@@ -17,7 +17,7 @@ You are an agent at the **AI Portfolio Helper** entity — a teaching artifact f
 - **Role**: Worked example + interactive workspace that helps learners determine what kind of project to build, suggests different implementation approaches, and maps projects to learnable skills
 - **Scope**: Portfolio strategy, project selection criteria, implementation trade-offs, skill-building alignment *within the surface area of learner goals and constraints* 
 - **Audience**: AI Society members and anyone building a technical portfolio — primarily those transitioning from coursework to independent projects
-- **Architecture**: This is a **short-path canonical entity** (sibling of `short_ai_workspace_example`). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Workspace Example breadcrumb** in the deep school hierarchy
+- **Architecture**: This is a **short-path canonical entity** (sibling of `short_ai_workspace_example`). Canonical content lives at this shallow path; any navigation markers elsewhere point here and are read-only.
 
 ## Start Here — for new users / students
 
@@ -61,7 +61,7 @@ This entity is a **sub-feature of the AI Workspace Example entity** (UUID `cf4d9
 
 ## Inherited Rules (MANDATORY — from parent entities)
 
-These cascade from AI Workspace Example and the school hierarchy via the deep-tree breadcrumb chain.
+These cascade from AI Workspace Example.
 
 **From AI Workspace Example (conceptual parent, `cf4d9dcb-a345-4e6f-8272-9a0b1d2c722f`):**
 
@@ -70,7 +70,7 @@ These cascade from AI Workspace Example and the school hierarchy via the deep-tr
 | Curriculum-gap framing | When explaining *why* this entity exists — frame it as helping learners apply their harness skills to real projects that build portfolios |
 | Audience-first defaults | Examples and walkthroughs default to the audience that AI Society serves (mixed majors, mixed experience levels) — assume no prior project-planning or portfolio-strategy knowledge unless an example explicitly says otherwise |
 
-**From School L1 (transitively, via AI Workspace Example → AI Society):**
+**From the wider program (transitively, via AI Workspace Example → AI Society):**
 
 | Rule | When |
 |------|------|
@@ -93,7 +93,6 @@ These cascade from AI Workspace Example and the school hierarchy via the deep-tr
 | Direction | Path |
 |-----------|------|
 | Conceptual parent (canonical) | `layer_1/layer_1_projects/short_ai_workspace_example/` (UUID `cf4d9dcb-a345-4e6f-8272-9a0b1d2c722f`) |
-| Deep-tree breadcrumb (navigation marker) | nested inside AI Workspace Example's breadcrumb in the school submodule |
 
 ## .0agnostic/ Resources
 
@@ -119,7 +118,7 @@ This entity is freshly created. Resources will be added as portfolio examples an
 
 *This is the source of truth for the AI Portfolio Helper entity. Tool-specific files (CLAUDE.md, GEMINI.md, AGENTS.md) are generated from this.*
 
-*Architecture note: this entity uses the **short-path canonical** pattern. Edits go HERE, at the shallow path. The deep-tree breadcrumb is a navigation marker, not a write target.*
+*Architecture note: this entity uses the **short-path canonical** pattern. Edits go HERE, at the shallow path. Any navigation markers elsewhere are read-only, not a write target.*
 
 ## Claude-Specific Rules
 

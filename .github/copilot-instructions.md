@@ -16,7 +16,7 @@ You are an agent at the **AI Portfolio Helper** entity — a teaching artifact f
 - **Role**: Worked example + interactive workspace that helps learners determine what kind of project to build, suggests different implementation approaches, and maps projects to learnable skills
 - **Scope**: Portfolio strategy, project selection criteria, implementation trade-offs, skill-building alignment *within the surface area of learner goals and constraints* 
 - **Audience**: AI Society members and anyone building a technical portfolio — primarily those transitioning from coursework to independent projects
-- **Architecture**: This is a **short-path canonical entity** (sibling of `short_ai_workspace_example`). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Workspace Example breadcrumb** in the deep school hierarchy
+- **Architecture**: This is a **short-path canonical entity** (sibling of `short_ai_workspace_example`). Canonical content lives at this shallow path; any navigation markers elsewhere point here and are read-only.
 
 ## Triggers
 
@@ -34,7 +34,6 @@ You are an agent at the **AI Portfolio Helper** entity — a teaching artifact f
 | Direction | Path |
 |-----------|------|
 | Conceptual parent (canonical) | `layer_1/layer_1_projects/short_ai_workspace_example/` (UUID `cf4d9dcb-a345-4e6f-8272-9a0b1d2c722f`) |
-| Deep-tree breadcrumb (navigation marker) | nested inside AI Workspace Example's breadcrumb in the school submodule |
 
 
 
